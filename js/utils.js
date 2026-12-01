@@ -4,7 +4,9 @@ let WHATSAPP_CEYFA = "";
 
 function actualizarWhatsappGlobal() {
   document.querySelectorAll("[data-whatsapp]").forEach(enlace => {
-    enlace.href = `https://wa.me/${WHATSAPP_CEYFA}`;
+    const texto = enlace.dataset.whatsappTexto;
+    enlace.href = `https://wa.me/${WHATSAPP_CEYFA}` +
+      (texto ? `?text=${encodeURIComponent(texto)}` : "");
   });
 }
 
