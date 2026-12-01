@@ -2491,3 +2491,124 @@ iframe.video-drive {
   margin: 0.25rem 0.5rem 0.5rem;
 }
 
+
+/* POSTEMPORADA 2026 (mismo estilo que el evento actual) */
+#postemporada-section .box-grid-custom {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+#postemporada-section .card-row-item-ancho {
+  grid-column: 1 / span 2;
+}
+
+#postemporada-section .card-row-item {
+  height: 100%;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1rem;
+  text-transform: uppercase;
+  padding: 0.75rem 1rem;
+}
+
+#postemporada-section .btn-square-custom {
+  border-radius: 0.5rem;
+}
+
+#postemporada-section .btn {
+  width: 100%;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.75rem 1.25rem;
+}
+
+#postemporada-section .card-evento {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+#postemporada-section .card-evento-fotos .tag-floating {
+  position: static;
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0.5rem;
+}
+
+#carouselFotosPostemporada img {
+  height: auto;
+}
+
+#postemporada-section .tabla-cuponeras {
+  margin-bottom: 1rem;
+}
+
+#postemporada-section .tabla-cuponeras table {
+  width: 100%;
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+#postemporada-section .tabla-cuponeras th {
+  background: var(--gradient-custom);
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  padding: 0.6rem 0.75rem;
+}
+
+#postemporada-section .tabla-cuponeras td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--cyan-custom-20);
+}
+
+#postemporada-section .tabla-cuponeras td:nth-child(2) {
+  color: white;
+  font-weight: 700;
+}
+
+#postemporada-section .tabla-cuponeras tbody tr:nth-child(even) {
+  background-color: var(--cyan-custom-10);
+}
+
+#postemporada-section .nota-cuponeras {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 575.98px) {
+  #postemporada-section .box-grid-custom {
+    grid-template-columns: 1fr !important;
+  }
+
+  #postemporada-section .card-row-item-ancho {
+    grid-column: 1 !important;
+  }
+
+  #postemporada-section .box-row-custom {
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.5rem;
+  }
+}
+
+/* Titulo Postemporada: tres lineas, sin cortar la palabra */
+#postemporada-section .titulo-postemporada {
+  font-size: clamp(1.75rem, 1rem + 2.6vw, 3.25rem);
+  hyphens: none;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+
+#postemporada-section .titulo-postemporada .linea-titulo {
+  display: block;
+  width: fit-content;
+  white-space: nowrap;
+}
